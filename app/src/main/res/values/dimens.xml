@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_pad_h">18dp</dimen>
+    <dimen name="dock_margin_h">14dp</dimen>
+    <dimen name="content_bottom_clearance">112dp</dimen>
+</resources>

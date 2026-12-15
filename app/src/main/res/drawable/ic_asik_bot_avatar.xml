@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="36dp"
+    android:height="36dp"
+    android:viewportWidth="36"
+    android:viewportHeight="36">
+    <!-- Lingkaran latar Deep Obsidian-Emerald -->
+    <path
+        android:fillColor="#075E49"
+        android:pathData="M18,1a17,17 0 1,0 0,34a17,17 0 1,0 0,-34z" />
+    <!-- Cincin highlight tipis -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M18,2.5a15.5,15.5 0 1,0 0,31a15.5,15.5 0 1,0 0,-31z"
+        android:strokeWidth="1.2"
+        android:strokeColor="#66A7F3D0" />
+    <!-- Antena & kepala bot modern -->
+    <path
+        android:fillColor="#A7F3D0"
+        android:pathData="M18,7.2a1.6,1.6 0 1,0 0,3.2a1.6,1.6 0 1,0 0,-3.2z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M17.2,10h1.6v2.2h-1.6z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M11.5,12.2h13c1.9,0 3.5,1.6 3.5,3.5v6.6c0,1.9 -1.6,3.5 -3.5,3.5h-13c-1.9,0 -3.5,-1.6 -3.5,-3.5v-6.6c0,-1.9 1.6,-3.5 3.5,-3.5z" />
+    <!-- Visor & mata bersinar -->
+    <path
+        android:fillColor="#0B1A16"
+        android:pathData="M12.2,15h11.6c1,0 1.8,0.8 1.8,1.8v3.6c0,1 -0.8,1.8 -1.8,1.8H12.2c-1,0 -1.8,-0.8 -1.8,-1.8v-3.6c0,-1 0.8,-1.8 1.8,-1.8z" />
+    <path
+        android:fillColor="#A7F3D0"
+        android:pathData="M14.8,17.4a1.35,1.35 0 1,0 0,2.7a1.35,1.35 0 1,0 0,-2.7z" />
+    <path
+        android:fillColor="#A7F3D0"
+        android:pathData="M21.2,17.4a1.35,1.35 0 1,0 0,2.7a1.35,1.35 0 1,0 0,-2.7z" />
+</vector>

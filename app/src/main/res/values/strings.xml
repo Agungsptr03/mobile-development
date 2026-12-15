@@ -1,5 +1,9 @@
 <resources>
     <string name="app_name">ASIK AI</string>
-    <!-- TODO: Remove or change this placeholder text -->
-    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="app_tagline">Asisten Keuangan &amp; Sentimen Bisnis UMKM</string>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_file">Data</string>
+    <string name="nav_maps">Lokasi</string>
+    <string name="nav_chatbot">Asisten</string>
+    <string name="nav_profile">Profil</string>
 </resources>

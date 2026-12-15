@@ -1,0 +1,25 @@
+tanggal,kategori,tipe,nominal,deskripsi,ulasan
+2026-10-01,Penjualan Kopi,Pemasukan,2850000,Penjualan harian espresso dan latte,Kopinya enak dan wangi serta pelayanan ramah
+2026-10-02,Bahan Baku,Pengeluaran,1250000,Pembelian biji kopi arabika dan susu segar,
+2026-10-03,Penjualan Kopi,Pemasukan,3120000,Penjualan akhir pekan dine-in,Tempat bersih nyaman dan penyajian cepat
+2026-10-04,Penjualan Snack,Pemasukan,980000,Penjualan pastry dan roti bakar,Roti hangat enak dan harga terjangkau
+2026-10-05,Operasional,Pengeluaran,450000,Listrik air dan kemasan cup,
+2026-10-07,Penjualan Kopi,Pemasukan,2640000,Penjualan weekday dan pesan antar,Rasa kopi mantap konsisten puas langganan
+2026-10-08,Bahan Baku,Pengeluaran,1180000,Restock sirup gula aren dan susu,
+2026-10-09,Penjualan Kopi,Pemasukan,2950000,Promo pagi kopi susu aren,Harga murah rasa lezat cocok buat kerja
+2026-10-10,Gaji Karyawan,Pengeluaran,1800000,Gaji paruh waktu 2 barista,
+2026-10-11,Penjualan Kopi,Pemasukan,3400000,Penjualan Sabtu ramai,Kopi enak sekali tapi antrean agak lama saat sore
+2026-10-12,Penjualan Snack,Pemasukan,1150000,Penjualan croissant dan brownies,Pastry segar gurih sangat memuaskan
+2026-10-14,Sewa Tempat,Pengeluaran,1500000,Cicilan sewa kios bulanan,
+2026-10-15,Penjualan Kopi,Pemasukan,2780000,Penjualan harian dan corporate order,Pesanan kantor tiba cepat dan rapi
+2026-10-16,Bahan Baku,Pengeluaran,1120000,Biji kopi houseblend dan es batu,
+2026-10-17,Pemasaran,Pengeluaran,350000,Iklan media sosial lokal,
+2026-10-18,Penjualan Kopi,Pemasukan,3250000,Penjualan akhir pekan,Barista ramah minuman segar recommended
+2026-10-19,Operasional,Pengeluaran,420000,Kemasan takeaway dan tisu,
+2026-10-21,Penjualan Kopi,Pemasukan,2890000,Penjualan harian gerai,Rasa selalu bagus dan tempat nyaman
+2026-10-22,Bahan Baku,Pengeluaran,1090000,Pembelian susu UHT dan bubuk matcha,
+2026-10-23,Penjualan Snack,Pemasukan,1020000,Paket sarapan kopi dan roti,Paket sarapan mantap murah dan cepat
+2026-10-24,Gaji Karyawan,Pengeluaran,1800000,Gaji paruh waktu 2 barista periode 2,
+2026-10-25,Penjualan Kopi,Pemasukan,3560000,Penjualan akhir bulan,Pelayanan ramah sekali kopi enak tidak kecewa
+2026-10-27,Operasional,Pengeluaran,380000,Perawatan mesin espresso rutin,
+2026-10-28,Penjualan Kopi,Pemasukan,2910000,Penjualan reguler akhir bulan,Langganan tetap rasa stabil dan bersih

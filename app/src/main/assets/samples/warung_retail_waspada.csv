@@ -1,0 +1,23 @@
+tanggal,kategori,tipe,nominal,deskripsi,ulasan
+2026-10-01,Penjualan Sembako,Pemasukan,3200000,Penjualan beras minyak dan gula,Barang lengkap harga cukup terjangkau
+2026-10-02,Kulakan Stok,Pengeluaran,2650000,Belanja grosir sembako agen utama,
+2026-10-04,Penjualan Minuman,Pemasukan,1450000,Minuman kemasan dan galon,Pelayanan cepat tetapi stok galon kadang habis
+2026-10-05,Operasional,Pengeluaran,520000,Listrik kulkas dan plastik belanja,
+2026-10-07,Penjualan Sembako,Pemasukan,2980000,Penjualan harian rumah tangga,Lokasi dekat nyaman tetapi antrean kasir lambat
+2026-10-08,Kulakan Stok,Pengeluaran,2450000,Restock mie instan dan minyak goreng,
+2026-10-10,Gaji Karyawan,Pengeluaran,1200000,Upah penjaga toko minggu 1-2,
+2026-10-11,Penjualan Sembako,Pemasukan,3350000,Belanja bulanan warga sekitar,Harga sedikit mahal dibanding minimarket sebelah
+2026-10-13,Kulakan Stok,Pengeluaran,2580000,Pembelian stok beras dan telur,
+2026-10-14,Sewa Tempat,Pengeluaran,1100000,Sewa ruko bulanan,
+2026-10-15,Penjualan Minuman,Pemasukan,1320000,Penjualan minuman dingin,Minuman dingin segar dan ramah
+2026-10-17,Operasional,Pengeluaran,490000,Biaya kirim barang dan perawatan freezer,
+2026-10-18,Penjualan Sembako,Pemasukan,3100000,Penjualan akhir pekan,Barang cukup rapi namun beberapa item kosong
+2026-10-20,Kulakan Stok,Pengeluaran,2400000,Restock kebutuhan dapur,
+2026-10-21,Penjualan Sembako,Pemasukan,2840000,Penjualan harian reguler,Pelayanan ramah dan cepat
+2026-10-22,Pemasaran,Pengeluaran,280000,Cetak spanduk promo mingguan,
+2026-10-24,Gaji Karyawan,Pengeluaran,1200000,Upah penjaga toko minggu 3-4,
+2026-10-25,Penjualan Minuman,Pemasukan,1510000,Penjualan akhir pekan,Cukup puas belanja di sini
+2026-10-26,Kulakan Stok,Pengeluaran,2350000,Pembelian stok ulang akhir bulan,
+2026-10-27,Penjualan Sembako,Pemasukan,2790000,Penjualan reguler,Harga beras mulai mahal semoga bisa turun
+2026-10-28,Operasional,Pengeluaran,460000,Kebersihan keamanan dan listrik tambahan,
+2026-10-29,Penjualan Sembako,Pemasukan,2920000,Penjualan tutup bulan,Pelayanan baik dan cukup lengkap
